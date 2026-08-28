@@ -1,0 +1,39 @@
+NET-001  ERRORS_DETECTED    IF_ADMIN_DOWN          Sub-interface administratively down
+NET-002  ERRORS_DETECTED    DHCP_POOL_EXHAUSTED    DHCP Scope Pool Exhaustion
+NET-003  ERRORS_DETECTED    DNS_LOOKUP_DISABLED    DNS service disabled on client subnet gateway
+NET-004  ERRORS_DETECTED    OSPF_HELLO_MISMATCH    OSPF Hello Timer Mismatch
+NET-005  ERRORS_DETECTED    ACL_EXPLICIT_DENY      Extended ACL blocking HTTP traffic
+NET-006  ERRORS_DETECTED    NAT_NO_OVERLOAD        NAT Overload/PAT keyword missing
+NET-007  NO_RULE_MATCH      -                      Overly permissive ACL on Guest VLAN
+NET-008  ERRORS_DETECTED    TRUNK_VLAN_PRUNED      VLAN pruned/missing from trunk allowed list
+NET-009  ERRORS_DETECTED    GW_MISMATCH            Host Default Gateway IP Misconfiguration
+NET-010  ERRORS_DETECTED    IF_SHUTDOWN_CFG        Management SVI interface in shutdown state
+NET-011  ERRORS_DETECTED    UPLINK_NOT_TRUNK       Inter-switch link configured as access instead of trunk
+NET-012  ERRORS_DETECTED    OSPF_PASSIVE_ON_LINK   Passive interface enabled on active OSPF link
+NET-013  ERRORS_DETECTED    WRONG_ACCESS_VLAN      Switch port assigned to wrong access VLAN
+NET-014  ERRORS_DETECTED    DHCP_NO_HELPER         Missing IP Helper-Address for DHCP Relay
+NET-015  ERRORS_DETECTED    STATIC_ROUTE_BAD_NH    Invalid static route next-hop IP address
+NET-016  ERRORS_DETECTED    ACL_MISSING_PORT       ACL missing FTP control port 21 permit rule
+NET-017  ERRORS_DETECTED    NAT_NO_INSIDE          NAT interface direction missing on internal interface
+NET-018  ERRORS_DETECTED    RADIUS_SECRET_MISMATCH RADIUS Shared Secret Mismatch
+NET-019  ERRORS_DETECTED    NATIVE_VLAN_MISMATCH   Native VLAN Mismatch on trunk link
+NET-020  ERRORS_DETECTED    GW_OUTSIDE_SUBNET      Default Gateway outside client subnet range
+NET-021  ERRORS_DETECTED    REDIST_NO_SUBNETS      OSPF redistribution missing subnets flag
+NET-022  ERRORS_DETECTED    ACL_MISSING_PORT       ACL blocking SSL/TLS port 443
+NET-023  ERRORS_DETECTED    DUPLICATE_IP           Duplicate IP Address Assignment
+NET-024  ERRORS_DETECTED    VTP_DOMAIN_CASE        VTP Domain Name Mismatch 
+NET-025  ERRORS_DETECTED    DAI_UNTRUSTED_UPLINK   Uplink trunk port not configured as DAI trusted
+NET-026  ERRORS_DETECTED    PORT_SECURITY_VIOLATION Port security violation limit exceeded
+NET-027  ERRORS_DETECTED    HSRP_TIMER_MISMATCH    HSRP Timer Mismatch between peers
+NET-028  ERRORS_DETECTED    NO_DOT1Q_ENCAP         Missing 802.1Q encapsulation on sub-interface
+NET-029  ERRORS_DETECTED    IPV6_RA_SUPPRESSED     IPv6 Router Advertisements (RA) suppressed
+NET-030  ERRORS_DETECTED    CDP_DISABLED           CDP disabled globally on device
+NET-031  NO_RULE_MATCH      -                      ACL entry ordering: the permit at sequence 10 matches first, so the deny at sequence 20 is never evaluated
+NET-032  NO_RULE_MATCH      -                      Two equal cost default routes cause traffic to leave by one ISP and return by the other, so the stateful firewall drops the asymmetric flows
+NET-033  NO_RULE_MATCH      -                      DHCP pool spans the entire subnet with no excluded-address range, so leases are issued for addresses already assigned statically
+NET-034  NO_RULE_MATCH      -                      Bridge priority left at default on every switch, so an access switch won the root election and inter-switch traffic hairpins through it
+NET-035  NO_RULE_MATCH      -                      Static NAT with no inbound filter publishes every port on the mapped host, exposing services that were meant to stay internal
+NET-036  NO_RULE_MATCH      -                      The access-class ACL permits any source, so device management is reachable from every subnet instead of the management range only
+
+29 of 36 cases matched at least one rule
+cases with no rule match fall through to the llm

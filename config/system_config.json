@@ -1,0 +1,23 @@
+{
+  "app_name": "NetSage AI",
+  "version": "1.0",
+  "llm": {
+  "base_url": "https://openrouter.ai/api/v1",
+  "model": "stealth/ox-alpha",
+  "api_key_env": "NETSAGE_API_KEY",
+  "temperature": 0.1,
+  "max_tokens": 16000,
+  "timeout_seconds": 120,
+  "reasoning": { "effort": "low", "exclude": true }
+},
+  "thresholds": {
+    "rule_confidence_floor": 0.8,
+    "low_confidence_warning": 0.6
+  },
+  "paths": {
+    "cases": "data/cases.csv",
+    "review_log": "output/review_log.csv",
+    "batch_results": "output/ai_results.csv"
+  },
+  "review_actions": ["Accepted", "Edited", "Rejected"]
+}
